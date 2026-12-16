@@ -4,3 +4,4 @@
 -- couldn't copy/paste from remote nvim. this fixed it.
 vim.g.clipboard = 'osc52'
 vim.opt.clipboard = 'unnamedplus'
+vim.opt.relativenumber = false
